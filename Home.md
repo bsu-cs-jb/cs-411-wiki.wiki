@@ -1,6 +1,4 @@
-Welcome to the test-project-repo wiki!
-
-This is home.
+Welcome to the wiki for CS 411 Fall 2023.
 
 This is the 
 
