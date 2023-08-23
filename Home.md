@@ -19,7 +19,7 @@ Links:
   - node
   - react
   - etc
-- assign Lab 1
+- assign [[labs/Lab 1]]
   - [ ] Install node.js
   - [ ] Create a React Native project
   - [ ] Run it in a simulator, device, or web browser
