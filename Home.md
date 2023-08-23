@@ -4,3 +4,19 @@ Links:
 
 - [[CS 411 Syllabus]]
 - [[Installing Tools]]
+
+## Week One
+
+### Monday
+
+- Introduction to the course
+- BSU Admin
+- React Native demo
+
+### Wednesday
+
+- Introduction to the course tools
+  - node
+  - react
+  - etc
+- assign Lab 1
