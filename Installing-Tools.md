@@ -39,6 +39,7 @@ Install the LTS release of Node.js. "LTS" stands for "long-term support" and is 
 - Linux
   - Install using your system [package manager](https://nodejs.org/en/download/package-manager)
 
+Next [[Generate a React Native project]]
 
 
 ## Tools to Install
