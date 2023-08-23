@@ -8,14 +8,14 @@ npx create-expo-app -t expo-template-blank-typescript Lab1
 
 This command will create a new directory called `Lab1` in the current folder. This folder will be setup to run an Expo project using TypeScript. The folder will contain the following files:
 
-- `app.json`
-- `App.tsx`
-- `assets/`
-- `babel.config.js`
-- `node_modules/`
-- `package-lock.json`
-- `package.json`
-- `tsconfig.json`
+- `app.json` - configures the expo app
+- `App.tsx` - TypeScript code for the main App component
+- `assets/` - project assets such as images and icons
+- `babel.config.js` - babel configuration for compiling JavaScript
+- `node_modules/` - installed node module (package) dependencies
+- `package-lock.json` - contains "locked" versions of all installed packages
+- `package.json` - configures this node package and its dependencies
+- `tsconfig.json` - TypeScript compiler configuration
 
 
 
