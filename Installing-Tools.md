@@ -1,3 +1,16 @@
+For this course, we will be using the Expo tool to generate and execute a React Native application. Expo supports two modes of deploying an application to a mobile device. [Expo Go](https://docs.expo.dev/get-started/expo-go/) is a mobile application that allows you to test your React Native apps on Android and iOS. Expo Go is a mobile application that you will need to install on your device. (If you use Expo to debug on a simulator, Expo Go will be installed automatically).
+
+You will need to installed the following tools on your laptop.
+
+- node.js
+- git
+- watchman (for macOS and Linux)
+
+You may install Expo Go on your mobile device for testing:
+
+- [Expo Go on the Android Play Store](https://play.google.com/store/apps/details?id=host.exp.exponent)
+- [Expo Go on the iOS App Store](https://apps.apple.com/app/expo-go/id982107779)
+
 ## Tools to Install
 
 - [React Native Expo Installation Guide](https://reactnative.dev/docs/environment-setup)
